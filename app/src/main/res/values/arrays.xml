@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="payment_methods">
+        <item>Pilih Metode Pembayaran</item>
+        <item>Transfer Bank</item>
+        <item>Cash</item>
+        <item>E-Wallet (GoPay, OVO, Dana)</item>
+        <item>Kartu Kredit/Debit</item>
+    </string-array>
+</resources>
